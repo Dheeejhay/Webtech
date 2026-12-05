@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratory 4: The CSS Box Model</title>
+   <style>
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222222;
+    padding: 20px;
+    margin: 0;
+}
+
+.page-header {
+    max-width: 960px;
+    margin: 0 auto 24px auto;
+    text-align: center;
+}
+
+.page-header h1 {
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    line-height: 1.5;
+    color: #444444;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.card {
+    width: 280px;
+    min-height: 220px;
+    padding: 24px;             
+    margin: 14px;             
+    border: 1px solid #d0d7de;  
+    border-radius: 10px;        
+    background-color: #ffffff; 
+}
+
+.card h2 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 20px;
+    color: #111827;
+}
+
+.card p {
+    margin: 0;
+    line-height: 1.6;
+    color: #374151;
+}
+   </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="page-header">
+    <h1>My First Blog</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor, corporis, impedit sint velit temporibus fuga a sapiente adipisci, eaque aperiam animi! Neque ipsam harum minus vero magnam itaque.
+    </p>
+    </header>
+    <main class="card-container">
+        <div class="card">
+            <h2>First Card</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor, corporis, impedit sint velit temporibus fuga a sapiente adipisci, eaque aperiam animi! Neque ipsam harum minus vero magnam itaque.
+            </p>
+        </div>
+        <div class="card">
+            <h2>Second Card</h2>
+            <p>Neque ipsam harum minus vero magnam itaque. Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor, corporis, impedit sint velit temporibus fuga a sapiente adipisci, eaque aperiam animi!</p>
+        </div>
+        <div class="card">
+            <h2>Third Card</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor, corporis, impedit sint velit temporibus fuga a sapiente adipisci, eaque aperiam animi! Neque ipsam harum minus vero magnam itaque.</p>
+        </div>
+    </main>
+</body>
+</html>
